@@ -48,8 +48,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 600,
-        "y": 80,
+        "x": 580,
+        "y": 100,
         "wires": []
     }
 ]
